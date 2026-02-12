@@ -1,0 +1,24 @@
+# Git
+.git
+.gitignore
+
+# Build artifacts
+bin/
+*.exe
+server
+
+# IDE and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Test and coverage
+*.test
+coverage.out
+coverage.html
+
+# Docs and misc
+*.md
+Makefile
